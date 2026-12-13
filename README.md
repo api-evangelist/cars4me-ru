@@ -92,6 +92,12 @@ The data models the API reads and writes.
 
 - [QuoteEnvelope](https://apis.io/schemas/cars4me-ru/cars4me-ru-quote-envelope/)
 
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Cars4Me Ru Context](https://apis.io/jsonld/cars4me-ru/cars4me-ru-context/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -114,32 +120,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 31.6** — thin · rubric 0.27.0 · scored 2026-12-11
+**Kin Score 29.1** — thin · rubric 0.27.0 · scored 2026-12-13
 
 | Facet | Score |
 |---|---|
 | Discoverability | 67.9 |
-| Contract quality | 39.2 |
-| Contract governance | 79.1 |
+| Contract quality | 51.6 |
+| Contract governance | 22.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 26.2 |
+| Developer ergonomics | 32.6 |
 | Access clarity | 0.0 |
 
-**Agent readiness 48.8** — agent-ready (gated down from agent-native)
+**Agent readiness 44.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
