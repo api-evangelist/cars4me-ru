@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Cars4Me is a car rental service based in Irkutsk, Russia, offering self‑drive vehicle rentals without a driver. The company has operated since 2009 and provides an online catalog of available cars, dated availability, and itemized rental cost estimates in Russian rubles, with deposits handled separately. Its public read‑only API supplies vehicle listings and pricing information via GET requests, documented in an OpenAPI 3.1 specification.
+Cars4Me is a car rental service based in Irkutsk, Russia, offering self‑drive vehicle rentals without a driver. The company has operated since 2009 and provides an online catalog of available cars, dated availability, and itemized rental cost estimates in Russian rubles, with deposits handled separately. Its public read‑only API supplies vehicle listings and pricing information via GET requests, documented in an OpenAPI 3.1 specification. The API is designed for developers to integrate vehicle data into travel planning applications, price comparison tools, and fleet management dashboards. It returns structured JSON responses that include vehicle specifications, availability dates, location details, and pricing breakdowns, enabling seamless consumption without authentication or rate‑limiting constraints beyond standard fair‑use policies.
 
 **Areas:** Company · Car Rental · Russia · Irkutsk · Self-Drive
 
@@ -120,36 +120,36 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 36.6** — thin · rubric 0.30.0 · scored 2026-12-13
+**Kin Score 26.6** — thin · rubric 0.35.0 · scored 2026-12-12
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 54.8 |
-| Contract governance | 79.1 |
+| Contract quality | 48.0 |
+| Contract governance | 22.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 32.6 |
+| Developer ergonomics | 25.6 |
 | Access clarity | 0.0 |
 
-**Agent readiness 57.8** — agent-ready (gated down from agent-native)
+**Agent readiness 54.4** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | — |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
@@ -161,6 +161,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
 
 **Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
