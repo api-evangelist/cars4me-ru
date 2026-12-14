@@ -120,25 +120,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 29.1** — thin · rubric 0.27.0 · scored 2026-12-13
+**Kin Score 36.6** — thin · rubric 0.30.0 · scored 2026-12-13
 
 | Facet | Score |
 |---|---|
-| Discoverability | 67.9 |
-| Contract quality | 51.6 |
-| Contract governance | 22.0 |
+| Discoverability | 75.0 |
+| Contract quality | 54.8 |
+| Contract governance | 79.1 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 32.6 |
 | Access clarity | 0.0 |
 
-**Agent readiness 44.4** — agent-ready (gated down from agent-native)
+**Agent readiness 57.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | derived (partial credit) |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
@@ -146,19 +146,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | unknown |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cars4me-ru/](https://apis.io/providers/cars4me-ru/).
 
